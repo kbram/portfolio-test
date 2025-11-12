@@ -9,8 +9,12 @@ Rails.application.routes.draw do
   get "service-worker" => "rails/pwa#service_worker", as: :pwa_service_worker
   get "manifest" => "rails/pwa#manifest", as: :pwa_manifest
 
+  # Portfolio routes
   get "welcome", to: "pages#welcome"
+  get "portfolio", to: "pages#portfolio"
+  get "about", to: "pages#about"
+  get "contact", to: "pages#contact"
 
-  # Defines the root path route ("/")
-  # root "posts#index"
+  # Set root to welcome page
+  root "pages#welcome"
 end

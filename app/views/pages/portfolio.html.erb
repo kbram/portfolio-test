@@ -1,0 +1,137 @@
+<section class="portfolio-section">
+  <div class="container">
+    <div class="portfolio-header">
+      <h1 class="section-title">My Portfolio</h1>
+      <p class="section-subtitle">A showcase of my recent projects and accomplishments</p>
+    </div>
+
+    <div class="portfolio-grid">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=500&h=300&fit=crop" alt="E-commerce Platform">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="https://github.com/johndoe/ecommerce" target="_blank" class="project-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://ecommerce-demo.com" target="_blank" class="project-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">E-commerce Platform</h3>
+          <p class="project-description">A full-stack e-commerce solution built with Rails, React, and Stripe integration.</p>
+          <div class="project-tags">
+            <span class="tag">Rails</span>
+            <span class="tag">React</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Stripe</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=500&h=300&fit=crop" alt="Task Management App">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="https://github.com/johndoe/taskmanager" target="_blank" class="project-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://taskmanager-demo.com" target="_blank" class="project-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Task Management App</h3>
+          <p class="project-description">A collaborative task management application with real-time updates and team collaboration features.</p>
+          <div class="project-tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Socket.io</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Vue.js</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&h=300&fit=crop" alt="Analytics Dashboard">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="https://github.com/johndoe/analytics" target="_blank" class="project-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://analytics-demo.com" target="_blank" class="project-link">
+                <i class="fas fa-external-link-alt"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Analytics Dashboard</h3>
+          <p class="project-description">A comprehensive analytics dashboard with data visualization and real-time reporting capabilities.</p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">D3.js</span>
+            <span class="tag">Python</span>
+            <span class="tag">Docker</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card">
+        <div class="project-image">
+          <img src="https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=500&h=300&fit=crop" alt="Mobile App">
+          <div class="project-overlay">
+            <div class="project-links">
+              <a href="https://github.com/johndoe/mobile-app" target="_blank" class="project-link">
+                <i class="fab fa-github"></i>
+              </a>
+              <a href="https://play.google.com/store" target="_blank" class="project-link">
+                <i class="fab fa-google-play"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="project-content">
+          <h3 class="project-title">Fitness Tracking App</h3>
+          <p class="project-description">A cross-platform mobile application for fitness tracking with social features and workout plans.</p>
+          <div class="project-tags">
+            <span class="tag">React Native</span>
+            <span class="tag">Firebase</span>
+            <span class="tag">Redux</span>
+            <span class="tag">API Integration</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="portfolio-footer">
+      <p class="more-projects">Want to see more projects? Check out my 
+        <a href="https://github.com/johndoe" target="_blank" class="github-link">GitHub profile</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section">
+  <div class="container">
+    <div class="cta-content">
+      <h2>Let's Work Together</h2>
+      <p>Have a project in mind? I'd love to help bring your ideas to life.</p>
+      <%= link_to contact_path, class: "btn btn-primary btn-lg" do %>
+        Get In Touch
+      <% end %>
+    </div>
+  </div>
+</section>
